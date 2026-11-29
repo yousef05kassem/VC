@@ -6,7 +6,7 @@ En esta práctica se han desarrollado dos prototipos que reaccionan a la informa
 
 | | Prototipo | Idea | Modelo |
 |---|---|---|---|
-| **A** | **Mog Index** | Puntúa de 0 a 100 % el atractivo percibido de la cara ("cuánto *moggeas*") | **Entrenado por mí** (regresión sobre MEBeauty) |
+| **A** | **Mog Index** | Puntúa de 0 a 100 % el atractivo percibido de la cara | **Entrenado por mí** (regresión sobre MEBeauty) |
 | **B** | **Meme Imitation Challenge** | Hay que imitar la cara de un meme; el programa mide el parecido en % | Temática libre (blendshapes de MediaPipe) |
 
 ---
